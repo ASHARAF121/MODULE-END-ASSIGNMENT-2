@@ -1,0 +1,12 @@
+body{
+background-image: url('./form.jpg');
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+}
+.form-label{
+    color: white;
+}
+.form-check-label{
+    color: white;
+}
